@@ -1,4 +1,4 @@
-# Keanu Schurkus
+# Keanu-Wesley Schurkus
 
 Informatik-Student an der Ruhr-Universität Bochum. Python, Automatisierung, macOS.
 
